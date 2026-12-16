@@ -1,0 +1,31 @@
+# SOC Investigation – Failed Login Analysis
+
+**Project:** Windows Security Event Log Investigation
+
+**Event ID:** 4625  
+**Event Description:** An account failed to log on.
+
+**Operating System:** Windows 10 Home  
+**Logon Type:** 2 – Interactive  
+**Account Name:** SAGJ017  
+**Failure Reason:** Unknown user name or bad password  
+**Date:** 16 December 2026
+
+## Objective
+To investigate failed login attempts using Windows Event Viewer and understand how Windows records authentication failures.
+
+## Tools Used
+- Windows 10 Virtual Machine
+- Windows Event Viewer
+- Command Prompt
+- Audit Policy (auditpol)
+
+## Findings
+Successfully enabled failure auditing, generated failed login attempts, identified Event ID 4625 and examined the associated authentication failure details.
+
+## Conclusion
+Windows Security Event Logs provide useful information for detecting and investigating failed authentication attempts.
+
+## Evidence
+- 4625 Event Log screenshot
+- Saved Windows Security Event Log file
