@@ -28,7 +28,7 @@ Generated controlled failed logon attempts in the Windows 10 virtual machine and
 ### Observed Event Details
 - Event ID: 4625
 - Logon Type: 2 – Interactive
-- Failed Account: SAGJ017
+- Failed Account:xyz..
 - Failure Reason: Unknown user name or bad password
 - Computer: Win10
 
