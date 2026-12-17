@@ -1,4 +1,8 @@
 # SOC Alert Investigation – Windows Security Event Logs
+This is a very basic, beginner-level cybersecurity project designed for students taking their first steps into practical cybersecurity.
+The focus is on viewing, identifying, and understanding Windows Security Event Logs rather than performing an advanced SOC investigation.
+
+🔒 Privacy & Security: Some screenshots have been edited, and certain details have been modified or masked for privacy and security purposes. The content is shared strictly for educational purposes.
 
 ## 1. Project Overview
 This project demonstrates a basic Security Operations Center (SOC) investigation using Windows Security Event Logs.
